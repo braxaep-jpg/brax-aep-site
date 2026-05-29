@@ -242,6 +242,92 @@ h1 {
   box-shadow: 0 28px 60px rgba(0, 0, 0, 0.24);
 }
 
+.payhip-panel {
+  margin: 40px 0 28px;
+}
+
+.payhip-card {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 24px;
+  align-items: center;
+  padding: 28px;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.18);
+}
+
+.payhip-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 24px;
+  object-fit: cover;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.18);
+}
+
+.payhip-info {
+  min-height: 100%;
+}
+
+.section-label {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--accent-2);
+  margin-bottom: 16px;
+}
+
+.payhip-info h2 {
+  margin: 0 0 16px;
+  font-size: 2rem;
+}
+
+.preset-name {
+  margin: 0 0 18px;
+  font-size: 1.05rem;
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.price-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 22px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  color: #071625;
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
+.buy-help {
+  margin: 0 0 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.buy-action {
+  margin: 0;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+.buy-action a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.buy-action a:hover {
+  text-decoration: underline;
+}
+
 .neymar-badge {
   display: inline-flex;
   padding: 10px 16px;
@@ -283,7 +369,7 @@ h1 {
     padding: 28px 20px;
   }
 
-  .hero-card, .about-panel, .link-grid {
+  .hero-card, .about-panel, .link-grid, .payhip-card {
     grid-template-columns: 1fr;
   }
 
