@@ -86,47 +86,6 @@ h1 {
   display: flex;
   flex-wrap: wrap;
   gap: 16px;
-  margin-bottom: 28px;
-}
-
-.button-accent {
-  background: linear-gradient(135deg, #ffd93d, #ff8d49);
-  color: #071625;
-  box-shadow: 0 18px 40px rgba(255, 161, 50, 0.2);
-}
-
-.hero-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(280px, 420px);
-  gap: 32px;
-  align-items: center;
-}
-
-.hero-meta {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 16px;
-  margin-top: 20px;
-}
-
-.hero-meta-item {
-  display: inline-flex;
-  flex-direction: column;
-  gap: 6px;
-  padding: 16px 20px;
-  border-radius: 20px;
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-}
-
-.hero-meta-item strong {
-  font-size: 0.95rem;
-  color: #f7fafd;
-}
-
-.hero-meta-item span {
-  color: var(--muted);
-  font-size: 0.95rem;
 }
 
 .button {
@@ -213,48 +172,7 @@ h1 {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 18px;
-  margin: 32px 0 28px;
-}
-
-.services-panel {
-  margin: 40px 0 24px;
-}
-
-.section-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 18px;
-  margin-bottom: 18px;
-}
-
-.feature-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
-}
-
-.feature-card {
-  padding: 24px;
-  border-radius: 24px;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.16);
-}
-
-.feature-card h3 {
-  margin: 0 0 12px;
-  font-size: 1.15rem;
-}
-
-.feature-card p {
-  margin: 0;
-  color: var(--muted);
-  line-height: 1.75;
-}
-
-.section-head .section-label {
-  margin-bottom: 0;
+  margin: 42px 0 28px;
 }
 
 .link-item {
@@ -451,12 +369,7 @@ h1 {
     padding: 28px 20px;
   }
 
-  .hero-grid,
-  .hero-card,
-  .about-panel,
-  .link-grid,
-  .feature-grid,
-  .payhip-card {
+  .hero-card, .about-panel, .link-grid, .payhip-card {
     grid-template-columns: 1fr;
   }
 
